@@ -1,12 +1,12 @@
 [
   {
-    "id": "558ec982-48cd-42fe-b3b9-c1ab40be2cea",
-    "show_title": "PYTECA SELECTA",
-    "artist_name": "Equohm",
-    "time_str": "23:00 - 00:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/30f876e1-5d10-478f-9172-8d215a956527/2026-11-23T13:43:43.585Z-1024x1024.jpg",
-    "start_iso": "2026-11-28T23:00:00+01:00",
-    "end_iso": "2026-11-29T00:00:00+01:00",
-    "image_filename": "story_2300.png"
+    "id": "90286c4e-20a4-44ab-9cce-d975dee36104",
+    "show_title": "WAIT_NOISE",
+    "artist_name": "Chelidon Frame",
+    "time_str": "22:00 - 23:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/5127528c-39cf-4b29-aee9-e7cad175ed23/2026-11-22T17:58:55.064Z-1024x1024.jpg",
+    "start_iso": "2026-11-29T22:00:00+01:00",
+    "end_iso": "2026-11-29T23:00:00+01:00",
+    "image_filename": "story_2200.png"
   }
 ]
