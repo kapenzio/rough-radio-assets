@@ -1,42 +1,42 @@
 [
   {
-    "id": "7e2214b2-05bd-4184-8d92-5211f2fa9d55",
-    "show_title": "THE KEYS TO HEAVEN ARE PINK, DIDN'T YOU KNOW?",
-    "artist_name": "WarTech",
-    "time_str": "18:00 - 19:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/e7262adb-1467-4bdd-9a17-07a852fc585c/2026-11-26T10:26:21.322Z-1024x1024.jpg",
-    "start_iso": "2026-11-30T18:00:00+01:00",
-    "end_iso": "2026-11-30T19:00:00+01:00",
-    "image_filename": "story_1800.png"
+    "id": "efe8e448-04dc-4a08-8986-f0be1f66a038",
+    "show_title": "MECÁNICA VIVA",
+    "artist_name": "Autopartes",
+    "time_str": "11:00 - 12:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/22211e0d-7533-48e1-9fc5-0c42e731a015/2026-11-25T10:57:15.863Z-1024x1024.jpg",
+    "start_iso": "2026-12-01T11:00:00+01:00",
+    "end_iso": "2026-12-01T12:00:00+01:00",
+    "image_filename": "story_1100.png"
   },
   {
-    "id": "f10a065b-90d9-4e86-af86-178f227ab1ab",
-    "show_title": "THE ROUGH TAPE",
-    "artist_name": "Nimdaselector",
-    "time_str": "19:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/121829cb-b728-4106-8592-c1d9614b146e/2026-09-24T10:32:23.983Z-1024x1024.jpg",
-    "start_iso": "2026-11-30T19:00:00+01:00",
-    "end_iso": "2026-11-30T20:00:00+01:00",
-    "image_filename": "story_1900.png"
+    "id": "397d63f8-ae53-45e1-8ff3-17ab1b819799",
+    "show_title": "LOOKING FOR THE PERFECT BEAT",
+    "artist_name": "The Both And",
+    "time_str": "15:00 - 16:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/748a2af0-0421-4080-b6b2-a8e9d290a323/2026-11-27T14:16:22.442Z-1024x1024.jpg",
+    "start_iso": "2026-12-01T15:00:00+01:00",
+    "end_iso": "2026-12-01T16:00:00+01:00",
+    "image_filename": "story_1500.png"
   },
   {
-    "id": "c20e7707-ed8d-4093-8c9d-e702dbc96049",
-    "show_title": "COLLISIONI SONORE",
-    "artist_name": "Kalibaru",
+    "id": "dd8be3c9-1a89-44d2-8611-f32992e4fd69",
+    "show_title": "ROADBLOCK",
+    "artist_name": "Dropfellas",
+    "time_str": "17:00 - 18:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/4f8b124a-8db6-4084-8d98-390df15f19d4/2026-11-30T08:26:17.570Z-1024x1024.jpg",
+    "start_iso": "2026-12-01T17:00:00+01:00",
+    "end_iso": "2026-12-01T18:00:00+01:00",
+    "image_filename": "story_1700.png"
+  },
+  {
+    "id": "2c1f5086-0dbc-4d20-ade2-2faac68c9464",
+    "show_title": "TORSO",
+    "artist_name": "Rushab Nandha",
     "time_str": "20:00 - 21:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/eb1e212e-59f8-4506-9a3b-c0642f095a58/2026-11-29T08:44:08.338Z-1024x1024.jpg",
-    "start_iso": "2026-11-30T20:00:00+01:00",
-    "end_iso": "2026-11-30T21:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/e7028acb-5894-4bae-9b68-1e2fa7e510c4/2026-11-24T12:43:53.527Z-1024x1024.jpg",
+    "start_iso": "2026-12-01T20:00:00+01:00",
+    "end_iso": "2026-12-01T21:00:00+01:00",
     "image_filename": "story_2000.png"
-  },
-  {
-    "id": "2c94ddeb-44ca-4ea3-9888-a56e80985777",
-    "show_title": "INSIDE THE PLACE",
-    "artist_name": "Eyesa",
-    "time_str": "22:00 - 00:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/42a7b25c-80b6-4160-a25b-f0ed57d3e3e4/2026-09-24T10:38:43.256Z-1024x1024.jpg",
-    "start_iso": "2026-11-30T22:00:00+01:00",
-    "end_iso": "2026-12-01T00:00:00+01:00",
-    "image_filename": "story_2200.png"
   }
 ]
