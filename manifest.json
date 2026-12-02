@@ -1,42 +1,42 @@
 [
   {
-    "id": "efe8e448-04dc-4a08-8986-f0be1f66a038",
-    "show_title": "MECÁNICA VIVA",
-    "artist_name": "Autopartes",
-    "time_str": "11:00 - 12:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/22211e0d-7533-48e1-9fc5-0c42e731a015/2026-11-25T10:57:15.863Z-1024x1024.jpg",
-    "start_iso": "2026-12-01T11:00:00+01:00",
-    "end_iso": "2026-12-01T12:00:00+01:00",
-    "image_filename": "story_1100.png"
+    "id": "f46eb659-1de0-413d-adc7-3853c16f4b02",
+    "show_title": "AMBIVALENT INVITES - COLD SPRING",
+    "artist_name": "Abby Helasdottir",
+    "time_str": "18:00 - 19:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/ac8d9f9e-5f4d-4300-8741-02dd4ae848de/2026-11-24T08:06:18.995Z-1024x1024.jpg",
+    "start_iso": "2026-12-02T18:00:00+01:00",
+    "end_iso": "2026-12-02T19:00:00+01:00",
+    "image_filename": "story_1800.png"
   },
   {
-    "id": "397d63f8-ae53-45e1-8ff3-17ab1b819799",
-    "show_title": "LOOKING FOR THE PERFECT BEAT",
-    "artist_name": "The Both And",
-    "time_str": "15:00 - 16:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/748a2af0-0421-4080-b6b2-a8e9d290a323/2026-11-27T14:16:22.442Z-1024x1024.jpg",
-    "start_iso": "2026-12-01T15:00:00+01:00",
-    "end_iso": "2026-12-01T16:00:00+01:00",
-    "image_filename": "story_1500.png"
-  },
-  {
-    "id": "dd8be3c9-1a89-44d2-8611-f32992e4fd69",
-    "show_title": "ROADBLOCK",
-    "artist_name": "Dropfellas",
-    "time_str": "17:00 - 18:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/4f8b124a-8db6-4084-8d98-390df15f19d4/2026-11-30T08:26:17.570Z-1024x1024.jpg",
-    "start_iso": "2026-12-01T17:00:00+01:00",
-    "end_iso": "2026-12-01T18:00:00+01:00",
-    "image_filename": "story_1700.png"
-  },
-  {
-    "id": "2c1f5086-0dbc-4d20-ade2-2faac68c9464",
-    "show_title": "TORSO",
-    "artist_name": "Rushab Nandha",
+    "id": "8959659f-1377-4888-81ec-3ec0899f3e72",
+    "show_title": "SILENCE AFTER SOUND",
+    "artist_name": "ETRA",
     "time_str": "20:00 - 21:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/e7028acb-5894-4bae-9b68-1e2fa7e510c4/2026-11-24T12:43:53.527Z-1024x1024.jpg",
-    "start_iso": "2026-12-01T20:00:00+01:00",
-    "end_iso": "2026-12-01T21:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/a37fd94b-62f7-485a-bae4-1db243955d56/2026-09-30T10:29:19.395Z-1024x1024.jpg",
+    "start_iso": "2026-12-02T20:00:00+01:00",
+    "end_iso": "2026-12-02T21:00:00+01:00",
     "image_filename": "story_2000.png"
+  },
+  {
+    "id": "0f3637f2-e569-4140-ab56-44f19a2e742b",
+    "show_title": "DISRUPTIVE BLENDS",
+    "artist_name": "PoporNot",
+    "time_str": "21:00 - 22:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/f561f530-aad0-4bf7-8d33-54f3e4947cc7/2026-11-27T09:01:12.450Z-1024x1024.jpg",
+    "start_iso": "2026-12-02T21:00:00+01:00",
+    "end_iso": "2026-12-02T22:00:00+01:00",
+    "image_filename": "story_2100.png"
+  },
+  {
+    "id": "63e6f1d6-8c25-43f9-8443-2c6931e36516",
+    "show_title": "HARD DRIVE",
+    "artist_name": "RYLO",
+    "time_str": "22:00 - 23:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/4ef73469-53bb-4f54-a67b-059b0093d928/2026-09-30T10:31:11.608Z-1024x1024.jpg",
+    "start_iso": "2026-12-02T22:00:00+01:00",
+    "end_iso": "2026-12-02T23:00:00+01:00",
+    "image_filename": "story_2200.png"
   }
 ]
