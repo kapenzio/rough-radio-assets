@@ -1,32 +1,22 @@
 [
   {
-    "id": "533f084f-4a11-49cf-8725-d2378641a21b",
-    "show_title": "MIND THE BASS",
-    "artist_name": "Sublime",
-    "time_str": "16:00 - 17:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/cbed6236-ec57-4054-b5e2-33478312f964/2026-12-01T08:31:58.348Z-1024x1024.jpg",
-    "start_iso": "2026-12-04T16:00:00+01:00",
-    "end_iso": "2026-12-04T17:00:00+01:00",
-    "image_filename": "story_1600.png"
+    "id": "54fed279-6887-4003-9471-b5b7e47b83c9",
+    "show_title": "PEPPERMINT CANDY",
+    "artist_name": "Yunjin",
+    "time_str": "19:00 - 20:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/8a28717d-e880-4d56-9ae8-10ac1e41791c/2026-11-29T09:00:06.409Z-1024x1024.jpg",
+    "start_iso": "2026-12-06T19:00:00+01:00",
+    "end_iso": "2026-12-06T20:00:00+01:00",
+    "image_filename": "story_1900.png"
   },
   {
-    "id": "cbf4c27b-d48a-4c01-8a4b-bfd17ed80708",
-    "show_title": "ALCHEMY 1996",
-    "artist_name": "Slava Bogu",
-    "time_str": "21:00 - 22:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/e649bd9b-2b32-4b36-8fa9-56b11127ca18/2026-11-30T08:30:30.547Z-1024x1024.jpg",
-    "start_iso": "2026-12-04T21:00:00+01:00",
-    "end_iso": "2026-12-04T22:00:00+01:00",
-    "image_filename": "story_2100.png"
-  },
-  {
-    "id": "5dd13ce8-39da-4f8e-8b7e-ca20fb341b29",
-    "show_title": "O URUCUM",
-    "artist_name": "PHANTOM SEQNCE",
-    "time_str": "22:00 - 23:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/82a63ba9-79a9-4ba8-a7ec-b90ed3f98cb5/2026-11-23T14:31:31.888Z-1024x1024.jpg",
-    "start_iso": "2026-12-04T22:00:00+01:00",
-    "end_iso": "2026-12-04T23:00:00+01:00",
-    "image_filename": "story_2200.png"
+    "id": "2762326f-642a-4ed2-a20a-ceb75b4c30b5-r_index-2026-12-06T19:00:00.000Z",
+    "show_title": "COOKING W LIMES",
+    "artist_name": "Marcel Haynes",
+    "time_str": "20:00 - 21:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/0023b4ce-cf77-406a-b945-ba2c96c18cf8/2026-09-24T10:52:09.827Z-1024x1024.jpg",
+    "start_iso": "2026-12-06T20:00:00+01:00",
+    "end_iso": "2026-12-06T21:00:00+01:00",
+    "image_filename": "story_2000.png"
   }
 ]
