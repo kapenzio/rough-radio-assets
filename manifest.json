@@ -1,22 +1,62 @@
 [
   {
-    "id": "54fed279-6887-4003-9471-b5b7e47b83c9",
-    "show_title": "PEPPERMINT CANDY",
-    "artist_name": "Yunjin",
+    "id": "b9b97329-cc6d-4c6c-acbf-8bf7212cecb5",
+    "show_title": "PIZZA CLUB",
+    "artist_name": "Sarah",
+    "time_str": "13:00 - 14:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/61663040-64aa-4b30-b529-19ef1110013c/2026-12-03T11:07:59.695Z-1024x1024.jpg",
+    "start_iso": "2026-12-07T13:00:00+01:00",
+    "end_iso": "2026-12-07T14:00:00+01:00",
+    "image_filename": "story_1300.png"
+  },
+  {
+    "id": "164de5a4-c8ce-48cc-81b5-f6d5204f3393",
+    "show_title": "PIZZA CLUB",
+    "artist_name": "Aldo Rosati",
+    "time_str": "14:00 - 15:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/5410dc21-3e67-4c4f-aca7-74570f63ae95/2026-12-03T11:08:38.683Z-1024x1024.jpg",
+    "start_iso": "2026-12-07T14:00:00+01:00",
+    "end_iso": "2026-12-07T15:00:00+01:00",
+    "image_filename": "story_1400.png"
+  },
+  {
+    "id": "f5cdae9b-62e3-4e6a-8cce-c15e7aa5c897",
+    "show_title": "PIZZA CLUB",
+    "artist_name": "DJ Cream",
+    "time_str": "15:00 - 16:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b1ffcf4f-6eb6-40e4-ac12-20dbfac6285f/2026-12-03T11:08:28.010Z-1024x1024.jpg",
+    "start_iso": "2026-12-07T15:00:00+01:00",
+    "end_iso": "2026-12-07T16:00:00+01:00",
+    "image_filename": "story_1500.png"
+  },
+  {
+    "id": "8259f088-7d17-4985-a650-af86813fe595",
+    "show_title": "RITMO O NIENTE",
+    "artist_name": "kēnnēth",
+    "time_str": "16:00 - 17:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/07b118e1-c543-4581-b670-4ef69352097e/2026-12-03T10:50:53.921Z-1024x1024.jpg",
+    "start_iso": "2026-12-07T16:00:00+01:00",
+    "end_iso": "2026-12-07T17:00:00+01:00",
+    "image_filename": "story_1600.png"
+  },
+  {
+    "id": "24b75fcd-efaa-4689-9fb2-286d01fb5ba6",
+    "show_title": "VISTULA NOIR",
+    "artist_name": "Mx Terrible",
     "time_str": "19:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/8a28717d-e880-4d56-9ae8-10ac1e41791c/2026-11-29T09:00:06.409Z-1024x1024.jpg",
-    "start_iso": "2026-12-06T19:00:00+01:00",
-    "end_iso": "2026-12-06T20:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/a821db07-981f-4472-a982-7de97de4020c/2026-09-07T09:45:52.502Z-1024x1024.jpg",
+    "start_iso": "2026-12-07T19:00:00+01:00",
+    "end_iso": "2026-12-07T20:00:00+01:00",
     "image_filename": "story_1900.png"
   },
   {
-    "id": "2762326f-642a-4ed2-a20a-ceb75b4c30b5-r_index-2026-12-06T19:00:00.000Z",
-    "show_title": "COOKING W LIMES",
-    "artist_name": "Marcel Haynes",
-    "time_str": "20:00 - 21:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/0023b4ce-cf77-406a-b945-ba2c96c18cf8/2026-09-24T10:52:09.827Z-1024x1024.jpg",
-    "start_iso": "2026-12-06T20:00:00+01:00",
-    "end_iso": "2026-12-06T21:00:00+01:00",
-    "image_filename": "story_2000.png"
+    "id": "17adbfe5-2322-4bc9-b58e-6a1d1cde0817",
+    "show_title": "PROMISES",
+    "artist_name": "Persie",
+    "time_str": "21:00 - 23:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/0178acb2-5f62-4b62-bb22-8cf9c72614ff/2026-10-13T09:51:04.846Z-1024x1024.jpg",
+    "start_iso": "2026-12-07T21:00:00+01:00",
+    "end_iso": "2026-12-07T23:00:00+01:00",
+    "image_filename": "story_2100.png"
   }
 ]
