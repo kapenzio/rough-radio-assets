@@ -1,32 +1,52 @@
 [
   {
-    "id": "b0fd338a-7de6-4545-8038-447c7b1e30e5",
-    "show_title": "DRIFT FM",
-    "artist_name": "W.I.P.",
+    "id": "ae55bb89-7ef0-4485-8da6-21323f53a4fc",
+    "show_title": "PARTIAL",
+    "artist_name": "Madame Charlie",
+    "time_str": "17:00 - 18:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/f5635e4f-40ef-4985-b909-768bef49e1f3/2026-12-05T12:01:01.738Z-1024x1024.jpg",
+    "start_iso": "2026-12-09T17:00:00+01:00",
+    "end_iso": "2026-12-09T18:00:00+01:00",
+    "image_filename": "story_1700.png"
+  },
+  {
+    "id": "b9ff2789-eaf9-4ac6-b16e-ccede5445f58",
+    "show_title": "NEVERHOOD WITH TESLASONIC DJ SET",
+    "artist_name": "LDWG pres",
     "time_str": "18:00 - 19:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/325e598d-971d-46bb-b073-58b94a40376e/2026-12-07T09:45:35.886Z-1024x1024.jpg",
-    "start_iso": "2026-12-08T18:00:00+01:00",
-    "end_iso": "2026-12-08T19:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/f1250a29-2d28-4a0b-b99e-942fda6d9be7/2026-12-07T17:21:27.504Z-1024x1024.jpg",
+    "start_iso": "2026-12-09T18:00:00+01:00",
+    "end_iso": "2026-12-09T19:00:00+01:00",
     "image_filename": "story_1800.png"
   },
   {
-    "id": "a852b60b-ef53-42ee-a675-ad0bcec15c89",
-    "show_title": "IKIGAI",
-    "artist_name": "Mantis",
-    "time_str": "19:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/49a01763-085e-4617-a9ca-c8ca8c670c4a/2026-12-08T08:30:26.406Z-1024x1024.jpg",
-    "start_iso": "2026-12-08T19:00:00+01:00",
-    "end_iso": "2026-12-08T20:00:00+01:00",
-    "image_filename": "story_1900.png"
+    "id": "eea621a8-7fc8-475a-8e6a-133e67674fd4",
+    "show_title": "PAYOLA BLUES",
+    "artist_name": "Corey Mastrangelo",
+    "time_str": "20:00 - 21:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/72f04cea-8516-4d81-97b0-1fb0af6a6e3e/2026-11-24T14:11:56.280Z-1024x1024.jpg",
+    "start_iso": "2026-12-09T20:00:00+01:00",
+    "end_iso": "2026-12-09T21:00:00+01:00",
+    "image_filename": "story_2000.png"
   },
   {
-    "id": "01ae04fb-7554-49bd-a8fb-195769652a17",
-    "show_title": "SLOTHMACHINES PRES DUBBING THE EVERYDAY - LE VOCI DELLA CAMPAGNA",
-    "artist_name": "Canticum",
+    "id": "a8002706-a313-4f40-b994-d24e1e8b58a6",
+    "show_title": "PIANO PIANO • 1 YEAR ANNIVERSARY",
+    "artist_name": "Crisi Metropolitana",
     "time_str": "22:00 - 23:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/abc2b516-c47d-40b1-a682-b2046cbf517c/2026-12-07T10:00:49.737Z-1024x1024.jpg",
-    "start_iso": "2026-12-08T22:00:00+01:00",
-    "end_iso": "2026-12-08T23:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/ca2c8f6c-769e-4b84-be8f-e0312477a482/2026-09-07T07:23:49.018Z-1024x1024.jpg",
+    "start_iso": "2026-12-09T22:00:00+01:00",
+    "end_iso": "2026-12-09T23:00:00+01:00",
     "image_filename": "story_2200.png"
+  },
+  {
+    "id": "66c6b688-f209-43fc-911d-fb0fddf0996a",
+    "show_title": "FRESHNESS IN THE MIX",
+    "artist_name": "SKT",
+    "time_str": "23:00 - 00:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/9f532dc8-f200-4892-9b77-4a876384d4c4/2026-12-07T17:22:44.060Z-1024x1024.jpg",
+    "start_iso": "2026-12-09T23:00:00+01:00",
+    "end_iso": "2026-12-10T00:00:00+01:00",
+    "image_filename": "story_2300.png"
   }
 ]
