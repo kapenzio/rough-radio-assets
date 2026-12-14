@@ -1,32 +1,52 @@
 [
   {
-    "id": "6e2f6d04-5738-483c-a631-ef018cada64a",
-    "show_title": "PIEDI VERI",
-    "artist_name": "Inès",
+    "id": "8f2d0495-5a29-48ae-aa28-4a01f698a93c",
+    "show_title": "REFUSE",
+    "artist_name": "M.D.A.",
+    "time_str": "14:00 - 15:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/2f2eb417-b498-4ce0-88ee-97c2b89b2605/2026-12-09T14:52:38.150Z-1024x1024.jpg",
+    "start_iso": "2026-12-14T14:00:00+01:00",
+    "end_iso": "2026-12-14T15:00:00+01:00",
+    "image_filename": "story_1400.png"
+  },
+  {
+    "id": "47024642-3fc7-4b2d-9221-005ffcbe643e",
+    "show_title": "STIKY VERDE",
+    "artist_name": "MARTEK",
     "time_str": "18:00 - 19:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b3651d45-5500-44c8-8578-a20b29d12a3a/2026-12-09T09:07:17.835Z-1024x1024.jpg",
-    "start_iso": "2026-12-13T18:00:00+01:00",
-    "end_iso": "2026-12-13T19:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/fbaf1142-f3cf-46d4-acc0-629a46e74411/2026-12-13T11:50:51.231Z-1024x1024.jpg",
+    "start_iso": "2026-12-14T18:00:00+01:00",
+    "end_iso": "2026-12-14T19:00:00+01:00",
     "image_filename": "story_1800.png"
   },
   {
-    "id": "f44a39dd-412d-4b15-90a5-8760bfb7bfb4",
-    "show_title": "LANDSCAPING",
-    "artist_name": "Silver Spirit",
+    "id": "a4522522-6fe8-4854-976a-e210f20eeae6",
+    "show_title": "140° MINUTO",
+    "artist_name": "Thrax",
     "time_str": "19:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/c6d0c6e0-cb8f-4b27-bd83-019bb0cbc9a8/2026-12-09T14:51:21.564Z-1024x1024.jpg",
-    "start_iso": "2026-12-13T19:00:00+01:00",
-    "end_iso": "2026-12-13T20:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b6466607-d09f-4b79-a3fe-1e34eb24fb21/2026-12-07T13:01:46.216Z-1024x1024.jpg",
+    "start_iso": "2026-12-14T19:00:00+01:00",
+    "end_iso": "2026-12-14T20:00:00+01:00",
     "image_filename": "story_1900.png"
   },
   {
-    "id": "d468b9da-b0cd-4def-be74-0aa1074c2c86",
-    "show_title": "NERV RADIO SHOW - AQUARIUS AT PALOMA",
-    "artist_name": "Menqui",
+    "id": "ec7a7edf-b838-4641-a3bb-33c504f6a4cc",
+    "show_title": "BINARY DREAMSCAPES",
+    "artist_name": "Luyten",
     "time_str": "20:00 - 21:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b985c6b6-5860-454c-9070-ca50690c7fbd/2026-12-09T14:54:34.810Z-1024x1024.jpg",
-    "start_iso": "2026-12-13T20:00:00+01:00",
-    "end_iso": "2026-12-13T21:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/572f7a9e-e1d3-470f-8b46-750997d85390/2026-09-10T07:55:42.579Z-1024x1024.jpg",
+    "start_iso": "2026-12-14T20:00:00+01:00",
+    "end_iso": "2026-12-14T21:00:00+01:00",
     "image_filename": "story_2000.png"
+  },
+  {
+    "id": "cc027578-0640-48ab-941e-14da6a7392ba",
+    "show_title": "PRIMAL TALES",
+    "artist_name": "MA\\E",
+    "time_str": "22:00 - 23:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/3f05d960-c9d0-4514-8c36-83cb82da808e/2026-09-12T09:53:08.368Z-1024x1024.jpg",
+    "start_iso": "2026-12-14T22:00:00+01:00",
+    "end_iso": "2026-12-14T23:00:00+01:00",
+    "image_filename": "story_2200.png"
   }
 ]
