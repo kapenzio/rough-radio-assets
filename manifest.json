@@ -1,52 +1,32 @@
 [
   {
-    "id": "8f2d0495-5a29-48ae-aa28-4a01f698a93c",
-    "show_title": "REFUSE",
-    "artist_name": "M.D.A.",
-    "time_str": "14:00 - 15:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/2f2eb417-b498-4ce0-88ee-97c2b89b2605/2026-12-09T14:52:38.150Z-1024x1024.jpg",
-    "start_iso": "2026-12-14T14:00:00+01:00",
-    "end_iso": "2026-12-14T15:00:00+01:00",
-    "image_filename": "story_1400.png"
+    "id": "4e3936d2-df12-4a9d-bfaa-ffb23e4b0f41",
+    "show_title": "REMIXTAPE",
+    "artist_name": "C. Gia",
+    "time_str": "17:00 - 18:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/d44cc7c2-fbb0-4b83-b904-4581f3657d31/2026-11-15T09:27:32.966Z-1024x1024.jpg",
+    "start_iso": "2026-12-15T17:00:00+01:00",
+    "end_iso": "2026-12-15T18:00:00+01:00",
+    "image_filename": "story_1700.png"
   },
   {
-    "id": "47024642-3fc7-4b2d-9221-005ffcbe643e",
-    "show_title": "STIKY VERDE",
-    "artist_name": "MARTEK",
+    "id": "a95fc8d2-745f-49dd-a19b-9463c6c91428",
+    "show_title": "PUSSY NOISE",
+    "artist_name": "cyborgpussywitch",
     "time_str": "18:00 - 19:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/fbaf1142-f3cf-46d4-acc0-629a46e74411/2026-12-13T11:50:51.231Z-1024x1024.jpg",
-    "start_iso": "2026-12-14T18:00:00+01:00",
-    "end_iso": "2026-12-14T19:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/3c7ce267-36ad-47c1-a558-d13214c8aafe/2026-09-08T08:24:09.772Z-1024x1024.jpg",
+    "start_iso": "2026-12-15T18:00:00+01:00",
+    "end_iso": "2026-12-15T19:00:00+01:00",
     "image_filename": "story_1800.png"
   },
   {
-    "id": "a4522522-6fe8-4854-976a-e210f20eeae6",
-    "show_title": "140° MINUTO",
-    "artist_name": "Thrax",
-    "time_str": "19:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b6466607-d09f-4b79-a3fe-1e34eb24fb21/2026-12-07T13:01:46.216Z-1024x1024.jpg",
-    "start_iso": "2026-12-14T19:00:00+01:00",
-    "end_iso": "2026-12-14T20:00:00+01:00",
-    "image_filename": "story_1900.png"
-  },
-  {
-    "id": "ec7a7edf-b838-4641-a3bb-33c504f6a4cc",
-    "show_title": "BINARY DREAMSCAPES",
-    "artist_name": "Luyten",
-    "time_str": "20:00 - 21:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/572f7a9e-e1d3-470f-8b46-750997d85390/2026-09-10T07:55:42.579Z-1024x1024.jpg",
-    "start_iso": "2026-12-14T20:00:00+01:00",
-    "end_iso": "2026-12-14T21:00:00+01:00",
-    "image_filename": "story_2000.png"
-  },
-  {
-    "id": "cc027578-0640-48ab-941e-14da6a7392ba",
-    "show_title": "PRIMAL TALES",
-    "artist_name": "MA\\E",
-    "time_str": "22:00 - 23:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/3f05d960-c9d0-4514-8c36-83cb82da808e/2026-09-12T09:53:08.368Z-1024x1024.jpg",
-    "start_iso": "2026-12-14T22:00:00+01:00",
-    "end_iso": "2026-12-14T23:00:00+01:00",
-    "image_filename": "story_2200.png"
+    "id": "b62b2179-fea7-4e2a-9f0e-0e01955ea3e2",
+    "show_title": "MAI DORMIRE",
+    "artist_name": "Sleepy",
+    "time_str": "21:00 - 22:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/99f9c092-5de4-4c79-a2d7-1e2008927860/2026-09-08T08:26:03.719Z-1024x1024.jpg",
+    "start_iso": "2026-12-15T21:00:00+01:00",
+    "end_iso": "2026-12-15T22:00:00+01:00",
+    "image_filename": "story_2100.png"
   }
 ]
