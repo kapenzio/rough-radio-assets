@@ -1,42 +1,42 @@
 [
   {
-    "id": "e44916d3-0a6c-42de-93e4-e1567a467579",
-    "show_title": "PRESSURE DROP",
-    "artist_name": "Sista Bene",
-    "time_str": "17:00 - 18:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/04a45346-f2b6-4d62-bb12-0073fbf4f72b/2026-12-16T08:50:16.995Z-1024x1024.jpg",
-    "start_iso": "2026-12-16T17:00:00+01:00",
-    "end_iso": "2026-12-16T18:00:00+01:00",
-    "image_filename": "story_1700.png"
+    "id": "882fa0ef-63ce-447c-bf4b-85396ee50603",
+    "show_title": "PANMEDITERRANEAN MIXING",
+    "artist_name": "AmuniHabibi",
+    "time_str": "15:00 - 16:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/d773a47b-d55c-4bf8-b0a4-eb3f48bbbbc1/2026-12-13T11:51:56.663Z-1024x1024.jpg",
+    "start_iso": "2026-12-17T15:00:00+01:00",
+    "end_iso": "2026-12-17T16:00:00+01:00",
+    "image_filename": "story_1500.png"
   },
   {
-    "id": "bef810e5-50a9-466b-bb0f-ce679214dd74",
-    "show_title": "ECLECDIGS",
-    "artist_name": "Brett Eclectic",
-    "time_str": "18:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/e6656007-ba0a-4ecd-aded-8e549f4036a8/2026-09-08T08:43:53.908Z-1024x1024.jpg",
-    "start_iso": "2026-12-16T18:00:00+01:00",
-    "end_iso": "2026-12-16T20:00:00+01:00",
-    "image_filename": "story_1800.png"
+    "id": "2a924c96-f9b9-4ce5-93e2-357f92a49910",
+    "show_title": "DMT SOUND EMULATOR",
+    "artist_name": "Valerio, Celine and Eurocane",
+    "time_str": "16:00 - 18:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/0e8330b8-48e4-4292-8dde-cc66fad064a4/2026-12-16T13:04:32.720Z-1024x1024.jpg",
+    "start_iso": "2026-12-17T16:00:00+01:00",
+    "end_iso": "2026-12-17T18:00:00+01:00",
+    "image_filename": "story_1600.png"
   },
   {
-    "id": "91ef9a9d-ef44-4166-b9b3-0ce5c2d3b464",
-    "show_title": "KALA KALA [玩具]",
-    "artist_name": "Yuddy Ash",
-    "time_str": "21:00 - 22:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/03dbe3be-d880-4d4e-8f8b-6c55be6f0cea/2026-11-30T13:24:03.339Z-1024x1024.jpg",
-    "start_iso": "2026-12-16T21:00:00+01:00",
-    "end_iso": "2026-12-16T22:00:00+01:00",
-    "image_filename": "story_2100.png"
+    "id": "70c14570-7149-4f62-8ed4-65031ded6a90",
+    "show_title": "ALL LIUKK CAN EAT - LASAGNA",
+    "artist_name": "GipoLow",
+    "time_str": "19:00 - 20:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b38c3f7a-bf76-409c-90ac-03a66f00cde0/2026-12-16T08:50:37.673Z-1024x1024.jpg",
+    "start_iso": "2026-12-17T19:00:00+01:00",
+    "end_iso": "2026-12-17T20:00:00+01:00",
+    "image_filename": "story_1900.png"
   },
   {
-    "id": "a2eecd4d-71b4-4a50-8ac0-add59b1a9aad",
-    "show_title": "TWILIGHT ZONE",
-    "artist_name": "Ushara",
-    "time_str": "22:00 - 00:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/530864b1-0b45-4d84-8927-18a9a06fb22d/2026-12-15T06:38:01.682Z-1024x1024.jpg",
-    "start_iso": "2026-12-16T22:00:00+01:00",
-    "end_iso": "2026-12-17T00:00:00+01:00",
+    "id": "468f5eaa-481f-4c95-97ad-37aa3732fe73",
+    "show_title": "ADEPTA ICONS_007",
+    "artist_name": "WHRK",
+    "time_str": "22:00 - 23:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/2f258dce-b5d4-4d35-ab55-e2ad46de38a3/2026-12-15T10:50:47.065Z-1024x1024.jpg",
+    "start_iso": "2026-12-17T22:00:00+01:00",
+    "end_iso": "2026-12-17T23:00:00+01:00",
     "image_filename": "story_2200.png"
   }
 ]
