@@ -1,42 +1,32 @@
 [
   {
-    "id": "882fa0ef-63ce-447c-bf4b-85396ee50603",
-    "show_title": "PANMEDITERRANEAN MIXING",
-    "artist_name": "AmuniHabibi",
-    "time_str": "15:00 - 16:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/d773a47b-d55c-4bf8-b0a4-eb3f48bbbbc1/2026-12-13T11:51:56.663Z-1024x1024.jpg",
-    "start_iso": "2026-12-17T15:00:00+01:00",
-    "end_iso": "2026-12-17T16:00:00+01:00",
-    "image_filename": "story_1500.png"
+    "id": "f71ddb93-b686-4f2d-858c-4d924f338e27",
+    "show_title": "DISCO HOSPITAL",
+    "artist_name": "Arisu Neko",
+    "time_str": "21:00 - 22:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/92a13a05-5605-491d-9742-913deff286ce/2026-12-16T09:35:44.193Z-1024x1024.jpg",
+    "start_iso": "2026-12-18T21:00:00+01:00",
+    "end_iso": "2026-12-18T22:00:00+01:00",
+    "image_filename": "story_2100.png"
   },
   {
-    "id": "2a924c96-f9b9-4ce5-93e2-357f92a49910",
-    "show_title": "DMT SOUND EMULATOR",
-    "artist_name": "Valerio, Celine and Eurocane",
-    "time_str": "16:00 - 18:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/0e8330b8-48e4-4292-8dde-cc66fad064a4/2026-12-16T13:04:32.720Z-1024x1024.jpg",
-    "start_iso": "2026-12-17T16:00:00+01:00",
-    "end_iso": "2026-12-17T18:00:00+01:00",
-    "image_filename": "story_1600.png"
-  },
-  {
-    "id": "70c14570-7149-4f62-8ed4-65031ded6a90",
-    "show_title": "ALL LIUKK CAN EAT - LASAGNA",
-    "artist_name": "GipoLow",
-    "time_str": "19:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b38c3f7a-bf76-409c-90ac-03a66f00cde0/2026-12-16T08:50:37.673Z-1024x1024.jpg",
-    "start_iso": "2026-12-17T19:00:00+01:00",
-    "end_iso": "2026-12-17T20:00:00+01:00",
-    "image_filename": "story_1900.png"
-  },
-  {
-    "id": "468f5eaa-481f-4c95-97ad-37aa3732fe73",
-    "show_title": "ADEPTA ICONS_007",
-    "artist_name": "WHRK",
+    "id": "857f2844-dd3d-4b4b-8d61-784f72f59ce0",
+    "show_title": "DIRTY BOOGIE RADIO",
+    "artist_name": "Elestre & Tibo BRTZ",
     "time_str": "22:00 - 23:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/2f258dce-b5d4-4d35-ab55-e2ad46de38a3/2026-12-15T10:50:47.065Z-1024x1024.jpg",
-    "start_iso": "2026-12-17T22:00:00+01:00",
-    "end_iso": "2026-12-17T23:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/67db8f1c-a7fe-4709-967e-ce0d2d015816/2026-11-20T09:51:39.320Z-1024x1024.jpg",
+    "start_iso": "2026-12-18T22:00:00+01:00",
+    "end_iso": "2026-12-18T23:00:00+01:00",
     "image_filename": "story_2200.png"
+  },
+  {
+    "id": "db7694aa-90d0-416b-bb1e-86eddc59d17c-r_index-2026-12-18T22:00:00.000Z",
+    "show_title": "ALTAR OF THE SKY",
+    "artist_name": "Lúpa Lux",
+    "time_str": "23:00 - 00:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/f09754d0-0d4e-4be4-a923-a22258136599/2026-09-08T11:24:48.712Z-1024x1024.jpg",
+    "start_iso": "2026-12-18T23:00:00+01:00",
+    "end_iso": "2026-12-19T00:00:00+01:00",
+    "image_filename": "story_2300.png"
   }
 ]
