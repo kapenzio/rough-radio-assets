@@ -1,32 +1,32 @@
 [
   {
-    "id": "e28b8b30-53cb-46de-ae49-b449475a75a7",
-    "show_title": "MOLECOLA BIRB",
-    "artist_name": "VLKBIRBONA",
+    "id": "dd20e606-99f5-4a46-b7d3-15ebf7a5162f",
+    "show_title": "MERCURY'S MAGIC FLUTE",
+    "artist_name": "Lia Spadoni",
+    "time_str": "15:00 - 16:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/d1612853-d82c-4d8e-838a-d1656809efef/2026-12-18T13:58:43.611Z-1024x1024.jpg",
+    "start_iso": "2026-12-23T15:00:00+01:00",
+    "end_iso": "2026-12-23T16:00:00+01:00",
+    "image_filename": "story_1500.png"
+  },
+  {
+    "id": "06e01e03-c8a5-4549-8ebf-71ac963f9c4d",
+    "show_title": "TRAIN SELECTA",
+    "artist_name": "Rxxmer",
     "time_str": "16:00 - 17:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/593e4e9a-d64c-47ff-81d6-662bd32fb9b8/2026-12-21T08:42:52.166Z-1024x1024.jpg",
-    "start_iso": "2026-12-22T16:00:00+01:00",
-    "end_iso": "2026-12-22T17:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/0739c769-e996-45b7-9e4a-37aa269518f3/2026-09-14T18:31:27.399Z-1024x1024.jpg",
+    "start_iso": "2026-12-23T16:00:00+01:00",
+    "end_iso": "2026-12-23T17:00:00+01:00",
     "image_filename": "story_1600.png"
   },
   {
-    "id": "a214e233-7910-4942-a21e-0617983ccc24",
-    "show_title": "SONIC ARTEFACTS",
-    "artist_name": "Missing Ear",
-    "time_str": "17:00 - 18:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/80e427cf-72f8-4711-8e76-3be9ae821d55/2026-12-21T13:17:30.366Z-1024x1024.jpg",
-    "start_iso": "2026-12-22T17:00:00+01:00",
-    "end_iso": "2026-12-22T18:00:00+01:00",
-    "image_filename": "story_1700.png"
-  },
-  {
-    "id": "593c3055-124a-4b29-ab08-0fc81a6f4734",
-    "show_title": "B4 CITY SOUNDS",
-    "artist_name": "S-Mach Invites: Super Sunny",
-    "time_str": "23:00 - 00:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/4940c597-219a-448c-919d-d6842d7b63a6/2026-12-18T14:00:10.077Z-1024x1024.jpg",
-    "start_iso": "2026-12-22T23:00:00+01:00",
-    "end_iso": "2026-12-23T00:00:00+01:00",
-    "image_filename": "story_2300.png"
+    "id": "8bfdd0d8-2937-408b-b6e7-34d00a626c09",
+    "show_title": "MONO NO AWARE",
+    "artist_name": "madeooh",
+    "time_str": "22:00 - 23:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/492fc372-066a-4214-aa42-34d87107c0a8/2026-10-25T08:34:43.160Z-1024x1024.jpg",
+    "start_iso": "2026-12-23T22:00:00+01:00",
+    "end_iso": "2026-12-23T23:00:00+01:00",
+    "image_filename": "story_2200.png"
   }
 ]
