@@ -1,32 +1,42 @@
 [
   {
-    "id": "dd20e606-99f5-4a46-b7d3-15ebf7a5162f",
-    "show_title": "MERCURY'S MAGIC FLUTE",
-    "artist_name": "Lia Spadoni",
-    "time_str": "15:00 - 16:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/d1612853-d82c-4d8e-838a-d1656809efef/2026-12-18T13:58:43.611Z-1024x1024.jpg",
-    "start_iso": "2026-12-23T15:00:00+01:00",
-    "end_iso": "2026-12-23T16:00:00+01:00",
-    "image_filename": "story_1500.png"
+    "id": "43c1295a-a836-4007-9dea-280fa4a4efe0",
+    "show_title": "GANGA RADIO",
+    "artist_name": "Debi Wallace",
+    "time_str": "17:00 - 18:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/27b160dd-5147-4979-a743-eee7ebff3193/2026-12-21T08:46:32.439Z-1024x1024.jpg",
+    "start_iso": "2026-12-24T17:00:00+01:00",
+    "end_iso": "2026-12-24T18:00:00+01:00",
+    "image_filename": "story_1700.png"
   },
   {
-    "id": "06e01e03-c8a5-4549-8ebf-71ac963f9c4d",
-    "show_title": "TRAIN SELECTA",
-    "artist_name": "Rxxmer",
-    "time_str": "16:00 - 17:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/0739c769-e996-45b7-9e4a-37aa269518f3/2026-09-14T18:31:27.399Z-1024x1024.jpg",
-    "start_iso": "2026-12-23T16:00:00+01:00",
-    "end_iso": "2026-12-23T17:00:00+01:00",
-    "image_filename": "story_1600.png"
+    "id": "840071f6-4f25-4adc-a920-8c98b988e592",
+    "show_title": "DEMI DANCE SESSIONS",
+    "artist_name": "Nat",
+    "time_str": "18:00 - 19:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/61be274a-e52b-432b-a03e-de8269d2dde1/2026-12-15T10:49:56.713Z-1024x1024.jpg",
+    "start_iso": "2026-12-24T18:00:00+01:00",
+    "end_iso": "2026-12-24T19:00:00+01:00",
+    "image_filename": "story_1800.png"
   },
   {
-    "id": "8bfdd0d8-2937-408b-b6e7-34d00a626c09",
-    "show_title": "MONO NO AWARE",
-    "artist_name": "madeooh",
-    "time_str": "22:00 - 23:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/492fc372-066a-4214-aa42-34d87107c0a8/2026-10-25T08:34:43.160Z-1024x1024.jpg",
-    "start_iso": "2026-12-23T22:00:00+01:00",
-    "end_iso": "2026-12-23T23:00:00+01:00",
-    "image_filename": "story_2200.png"
+    "id": "58bdd6f1-d351-4e83-956c-eb556e8f7e59",
+    "show_title": "IDRIS MBAYE PRES WEATHER ARCHIVE",
+    "artist_name": "Wondja",
+    "time_str": "20:00 - 21:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/4717cdd2-c585-4a6b-9f8a-46bb1a5708cb/2026-12-22T11:44:43.109Z-1024x1024.jpg",
+    "start_iso": "2026-12-24T20:00:00+01:00",
+    "end_iso": "2026-12-24T21:00:00+01:00",
+    "image_filename": "story_2000.png"
+  },
+  {
+    "id": "24d1c3d9-3dc5-4017-b0a6-cec403870eac",
+    "show_title": "POLYRITMICA",
+    "artist_name": "JAIME FUENTE",
+    "time_str": "21:00 - 22:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/908a0eb7-3d3d-41c5-925b-be3310e4c106/2026-12-21T08:44:59.085Z-1024x1024.jpg",
+    "start_iso": "2026-12-24T21:00:00+01:00",
+    "end_iso": "2026-12-24T22:00:00+01:00",
+    "image_filename": "story_2100.png"
   }
 ]
