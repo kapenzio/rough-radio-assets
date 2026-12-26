@@ -1,52 +1,12 @@
 [
   {
-    "id": "59a03f83-255a-4c4f-ac24-cfab10a7e12b",
-    "show_title": "CHRISTMAS SONGS AROUND THE WORLD",
-    "artist_name": "Santa Claus",
-    "time_str": "15:30 - 18:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b0c6f2b3-60aa-474c-8f72-536f5bd222ed/2026-12-25T10:00:03.471Z-1024x1024.jpg",
-    "start_iso": "2026-12-25T15:30:00+01:00",
-    "end_iso": "2026-12-25T18:00:00+01:00",
-    "image_filename": "story_1530.png"
-  },
-  {
-    "id": "349149cb-c3fb-4710-81e0-c8bcf85c21de",
-    "show_title": "ROUGH RADIO CHRISTMAS SPECIAL",
-    "artist_name": "Santa Claus",
-    "time_str": "18:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/b0c6f2b3-60aa-474c-8f72-536f5bd222ed/2026-12-25T10:00:03.471Z-1024x1024.jpg",
-    "start_iso": "2026-12-25T18:00:00+01:00",
-    "end_iso": "2026-12-25T20:00:00+01:00",
-    "image_filename": "story_1800.png"
-  },
-  {
-    "id": "e171c6f9-3789-49ee-8366-b2b9b53f1f84",
-    "show_title": "PBJ TIME",
-    "artist_name": "Peanut Butter Jelly Crew",
-    "time_str": "20:00 - 21:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/523a6736-7a1a-49ee-9dd5-b771f385f125/2026-12-21T10:13:07.687Z-1024x1024.jpg",
-    "start_iso": "2026-12-25T20:00:00+01:00",
-    "end_iso": "2026-12-25T21:00:00+01:00",
-    "image_filename": "story_2000.png"
-  },
-  {
-    "id": "cb4a8ebb-db42-410a-9885-a532f70021e7",
-    "show_title": "LOST IN SOUNDSCAPE",
-    "artist_name": "Treaz aka 3AZ",
-    "time_str": "21:00 - 22:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/8d3b08f1-2c48-48aa-af69-c03fcef08555/2026-12-25T08:32:29.577Z-1024x1024.jpg",
-    "start_iso": "2026-12-25T21:00:00+01:00",
-    "end_iso": "2026-12-25T22:00:00+01:00",
-    "image_filename": "story_2100.png"
-  },
-  {
-    "id": "7f2e6f05-f1ec-46db-863d-5c1fb3d61d08",
-    "show_title": "AFTER SYID",
-    "artist_name": "D33B",
+    "id": "3a01f0b5-4189-4a28-a7f9-66fc966debdc",
+    "show_title": "PYTECA SELECTA",
+    "artist_name": "Cristian Comes",
     "time_str": "23:00 - 00:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/c4702e32-ce2a-43c9-822c-3bb61abb5f6b/2026-12-20T09:26:39.608Z-1024x1024.jpg",
-    "start_iso": "2026-12-25T23:00:00+01:00",
-    "end_iso": "2026-12-26T00:00:00+01:00",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/dbfc27be-ce91-4de0-877f-7bdbe9f8c91e/2026-12-18T16:22:40.219Z-1024x1024.jpg",
+    "start_iso": "2026-12-26T23:00:00+01:00",
+    "end_iso": "2026-12-27T00:00:00+01:00",
     "image_filename": "story_2300.png"
   }
 ]
