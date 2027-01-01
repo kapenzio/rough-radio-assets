@@ -1,32 +1,32 @@
 [
   {
-    "id": "994ff98b-2c13-49e0-acdd-9285010bdffd",
-    "show_title": "FRESCO VILLAGE",
-    "artist_name": "Alessandro Miglietta",
-    "time_str": "17:00 - 18:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/af20ef13-7ca1-428d-9299-0ebc082cc645/2026-12-26T14:14:14.141Z-1024x1024.jpg",
-    "start_iso": "2026-12-28T17:00:00+01:00",
-    "end_iso": "2026-12-28T18:00:00+01:00",
-    "image_filename": "story_1700.png"
+    "id": "1ce6bf19-0c4c-46ff-bc12-9c9ceb957dfb",
+    "show_title": "MIND THE BASS",
+    "artist_name": "Sublime",
+    "time_str": "16:00 - 17:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/cbed6236-ec57-4054-b5e2-33478312f964/2026-12-01T08:31:58.348Z-1024x1024.jpg",
+    "start_iso": "2027-01-01T16:00:00+01:00",
+    "end_iso": "2027-01-01T17:00:00+01:00",
+    "image_filename": "story_1600.png"
   },
   {
-    "id": "9655b202-54ea-41fe-bc3d-bfd67e576640",
-    "show_title": "THE KEYS TO HEAVEN ARE PINK, DIDN'T YOU KNOW?",
-    "artist_name": "rosachiavi",
-    "time_str": "18:00 - 19:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/bf2df3d6-8163-4364-80b1-bc9daf60e7d2/2026-09-24T10:30:46.009Z-1024x1024.jpg",
-    "start_iso": "2026-12-28T18:00:00+01:00",
-    "end_iso": "2026-12-28T19:00:00+01:00",
-    "image_filename": "story_1800.png"
+    "id": "c509366e-7474-47d7-9de0-850456698520",
+    "show_title": "ALCHEMY 1996",
+    "artist_name": "Slava Bogu",
+    "time_str": "21:00 - 22:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/e649bd9b-2b32-4b36-8fa9-56b11127ca18/2026-12-21T11:52:56.453Z-1024x1024.jpg",
+    "start_iso": "2027-01-01T21:00:00+01:00",
+    "end_iso": "2027-01-01T22:00:00+01:00",
+    "image_filename": "story_2100.png"
   },
   {
-    "id": "e666aaff-6f0e-4ec8-a41f-4713b0f96120",
-    "show_title": "THE ROUGH TAPE",
-    "artist_name": "Nimdaselector",
-    "time_str": "19:00 - 20:00 CET",
-    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/121829cb-b728-4106-8592-c1d9614b146e/2026-09-24T10:32:23.983Z-1024x1024.jpg",
-    "start_iso": "2026-12-28T19:00:00+01:00",
-    "end_iso": "2026-12-28T20:00:00+01:00",
-    "image_filename": "story_1900.png"
+    "id": "a1cfbf4c-0f18-44ca-bf83-06d3cb0f9f31",
+    "show_title": "O URUCUM",
+    "artist_name": "Mattute",
+    "time_str": "22:00 - 23:00 CET",
+    "artwork_url": "https://d4mt18vwj73wk.cloudfront.net/artistImage/rough-radio-9a2b1da0/91a61b6e-41f6-47e7-aca4-4a292ed2836d/2026-12-22T08:51:18.132Z-1024x1024.jpg",
+    "start_iso": "2027-01-01T22:00:00+01:00",
+    "end_iso": "2027-01-01T23:00:00+01:00",
+    "image_filename": "story_2200.png"
   }
 ]
